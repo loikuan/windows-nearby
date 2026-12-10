@@ -1,0 +1,34 @@
+{
+  "api": 2,
+  "id": "com.loikuan.windows-nearby",
+  "name": {
+    "en": "Windows Nearby Sharing",
+    "zh": "Windows 就近共享",
+    "zh-Hant": "Windows 就近共用"
+  },
+  "description": {
+    "en": "Share files and links with Windows' built-in Nearby Sharing (MS-CDP / Project Rome). Built on the ShortDev.Microsoft.ConnectedDevices library (GPL-3.0). Requires the Windows CDPSvc service to be stopped.",
+    "zh": "与 Windows 自带的「就近共享」（MS-CDP / Project Rome）互传文件和链接。基于 ShortDev.Microsoft.ConnectedDevices 库（GPL-3.0）。需要先停止 Windows 的 CDPSvc 服务。"
+  },
+  "version": "1.1.0",
+  "kind": "transport",
+  "category": "protocol",
+  "minNekodrop": "2.8.0",
+  "entry": {
+    "type": "exe",
+    "program": "nekodrop-windows-nearby.exe"
+  },
+  "permissions": [
+    "bluetooth",
+    "lan",
+    "send-files",
+    "receive-files",
+    "notify"
+  ],
+  "firewall": [
+    "tcp:5040",
+    "udp:5050"
+  ],
+  "publisher": "loikuan",
+  "homepage": "https://github.com/loikuan/windows-nearby"
+}
